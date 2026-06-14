@@ -21,7 +21,7 @@
 		"@types/node": "^25.8.0",
 		"@typescript-eslint/eslint-plugin": "5.29.0",
 		"@typescript-eslint/parser": "5.29.0",
-		"esbuild": "0.25.0",
+		"esbuild": "0.28.1",
 		"esbuild-plugin-polyfill-node": "^0.3.0",
 		"obsidian": ">=0.12.12",
 		"tslib": "2.4.0",
